@@ -7,7 +7,7 @@ A first-person robotics workshop you can run in a desktop browser. Start at the 
 ## Try it
 
 1. Choose your primary hand and select **Start at the bench**.
-2. Aim at a part or tool and read the action beside the crosshair. Click to send a hand, hold to keep working, and right-click to release. Open **Controls** for the full layout.
+2. Aim at a part or tool and read the action beside the crosshair. Click to send a hand, hold to keep working, and right-click to release. Press **H** for the full control layout.
 3. Pick up the transmitter with both hands. Use the drive controls and watch bus voltage and encoder readings. The laptop exposes the heading controller's gains, so you can compare a tuned response with an over-gained one.
 
 ## What runs in the simulation
@@ -17,6 +17,8 @@ A first-person robotics workshop you can run in a desktop browser. Start at the 
 | MULE-1 drivetrain | Battery voltage, current, gear ratio, wheel encoders, and the feedback loop that holds a heading. |
 | Electrical bench | A multimeter and modeled connections on the NASA-JPL Open Source Rover control boards. |
 | Humanoid station | A voxel adaptation of Berkeley Humanoid Lite and its trained walking policy running against the robot's MuJoCo model. |
+
+For a different example of a model acting inside software, [Missed Call Agent](https://github.com/badquestions/missed-call-agent) turns a conversation into a booked appointment. You can run the intake with Ollama and trace the scheduling decisions in Python.
 
 ## Build and credits
 
